@@ -2,6 +2,8 @@
 
 A self-contained, single-file **WebGL2** 3D coastal Japanese town & cozy life simulator set in **Aonagi (`青凪`)**. Zero external runtime dependencies or CDN fetches — the entire 3D engine, shaders, town geometry, procedural textures, embedded character textures, audio, and UI are packed into one portable `3.98 MB` `index.html`.
 
+**Live Playable Demo:** https://tidepost-3d.vercel.app
+
 ![Tidepost title screen with green coastal train, sakura blossoms, and Mt. Fuji at sunset](./screenshots/01_title.png)
 
 ## Features
