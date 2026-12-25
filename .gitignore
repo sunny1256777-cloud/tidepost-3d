@@ -1,0 +1,5 @@
+.vercel/
+.env.local
+verify_tmp.py
+.DS_Store
+*.log

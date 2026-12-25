@@ -1,0 +1,4 @@
+.vercel/
+verify_tmp.py
+.DS_Store
+*.log
